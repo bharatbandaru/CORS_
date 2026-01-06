@@ -12,7 +12,7 @@ This Python script checks for CORS (Cross-Origin Resource Sharing) vulnerability
 
 **Clone the repository:**
 
-1. git clone https://github.com/0xNehru/cors-vulnerability-checker.git
+1. git clone https://github.com/bharatbandaru/cors-vulnerability-checker.git
    
 __Navigate to the project directory:__
 
